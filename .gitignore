@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados e arquivos locais
+*.xlsx
+*.xls
+*.pdf
+
+# Variáveis de ambiente
+.env
+
+# Arquivos gerados pela automação
+downloads/
+output/
